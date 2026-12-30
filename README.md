@@ -7,7 +7,7 @@
 **내 Claude Code 세션이 모두 한 사무실에 출근해요.**<br>
 일하는 모습을 보고, 지시하고, 번 점수로 사무실과 섬을 꾸며요.
 
-[English](#english)
+**한국어** · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md)
 
 </div>
 
@@ -111,15 +111,3 @@
 - 원작자께서 이 소개를 내리길 원하시면 Issues에 알려 주세요. 바로 내릴게요.
 
 개인이 만든 것으로, Anthropic의 공식 제품이 아니에요. Claude와 Claude Code는 Anthropic의 상표예요.
-
-## English
-
-**A voxel office where your AI coding sessions come to work.** Every Claude Code session is a team in one shared office. Watch them work, send prompts and approve tools from the browser, and spend the points they earn on furniture, pets, a garden and an island.
-
-Open a terminal, pictures and files right in the office, clock sessions in and out, choose from more than 400 items, change the weather by magic, order at the bar, sit round the campfire, go fishing, and wait for Santa's sleigh.
-
-**This is a preview only: there is no code here and nothing to install yet.** It is a modified version of [Agents at Work](https://github.com/natansalvadorligabo/agents-at-work) by [natansalvadorligabo](https://github.com/natansalvadorligabo). The original has no licence, so I have [asked for permission](https://github.com/natansalvadorligabo/agents-at-work/issues/1), and I won't publish the code without it. All rights to the original work shown in these pictures stay with its author.
-
-To the original author: thank you for the wonderful idea! If you would like anything here changed or taken down, please open an issue and I will do it right away.
-
-An independent project, not made or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.
